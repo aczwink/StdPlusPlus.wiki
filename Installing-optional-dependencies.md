@@ -1,5 +1,10 @@
 # Backends
 
+## gtk3
+
+### Ubuntu
+apt-get install libgtk-3-dev
+
 # Extensions
 
 ## liblzma (XZ Utils)
