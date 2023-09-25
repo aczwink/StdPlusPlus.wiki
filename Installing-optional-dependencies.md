@@ -7,6 +7,11 @@
 
 # Extensions
 
+## fuse3
+
+### Ubuntu
+`apt-get install libfuse3-dev`
+
 ## liblzma (XZ Utils)
 
 ### macOS
